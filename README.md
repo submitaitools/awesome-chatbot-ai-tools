@@ -14,6 +14,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Claude](https://claude.ai/)
 - [Google Gemini](https://deepmind.google/discover/gemini/)
 - [Perplexity AI](https://www.perplexity.ai/)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [YouChat](https://you.com/)
 
 ---
